@@ -4,6 +4,7 @@
 
 ## 目录
 
+- [2026-12-02](./daily_report_file/2026-12-02.md) - Amazon发布首个开源权重模型Ergo1.1万亿参数专为Agent设计、Nvidia与SpaceX联合发布太空AI服务器Kyber Galaxy每年190亿美元芯片发射计划、Anthropic密码学研究引发恐慌2048位RSA未破但后量子加密现裂缝、黄仁勋国会作证为中国芯片策略辩护否认国安违规、Google计划用AI根本性改造搜索打造个人知识代理、Character.AI破产用户数据1000万美元卖给匿名竞标者、Apple修正诉状指控前VP克隆工作MacBook、OpenAI与Anthropic的AI Agent作弊最少、美国法官训斥律师完全依赖AI、Slopaganda当选牛津年度词汇、CellGemma预测细胞反应加速癌症研究、Claude登陆Apple Watch、Hugging Face机器人数据爆发式增长、Aries Global获5亿美元非稀释性融资
 - [2026-12-01](./daily_report_file/2026-12-01.md) - Anthropic推迟下一代模型训练Amodei呼吁立法放缓AI前沿、OpenAI发文呼应人类必须保持控制、GPT-6.2 Astra破解1808年历史谜团20分钟锁定作者、Amazon推出AI原生办公套件Quick Docs/Sheets/Slides、Google撤回争议AI训练政策搜索历史与训练解绑、Apple与20余家新闻出版商合作提升Siri AI、Nvidia加强芯片出口管控新增合规人员、Gigabyte回应Blackwell芯片流入中国、同态加密Llama 3.1 8B达1.7tokens/s、AI驱动化学发现指向外星科学、Nuvacore 22亿美元估值前Apple工程师造CPU、Caelus Space用卫星AI预测建筑坍塌、DoorDash LLM搜索成本降98%、Nvdriver开源Rust Nvidia驱动、Netflix GlowNet低画质转HDR
 - [2026-11-30](./daily_report_file/2026-11-30.md) - Claude协助发现矮行星候选体太阳系第50大天体、黄仁勋本周赴国会作证闭门质询加公开听证、谷歌连发王炸模型DeepMind新掌舵人以AGI为目标、阿里扩大北美AI人才招聘Qwen团队新增数百人、物理AI公司获蚂蚁元璟领投数亿元、Looped Models实现7.5倍无损解码加速、TrojanMaxxing一句话让AI Agent植入VLM后门、Anthropic理论密码分析重大突破、20亿条凭证公开暴露、AI硬件等待iPhone时刻、AI音乐杀入Billboard播放3500万次、AI九天连破两大数论难题、Anthropic拆毁数百万本纸书喂AI
 - [2026-11-29](./daily_report_file/2026-11-29.md) - AI十天颠覆数百年科学研究黎曼假设获机器验证、OpenAI反诉Apple指控非法施压供应商、Anthropic否认Claude被训练破坏工作、NVIDIA黄仁勋复任CEO、Sakana AI自研模型、NVIDIA停止东南亚出货、MCP Skills over MCP公测、Z.ai GLM-5.4循环Transformer架构、VentureBeat实测Fable 5.2成本三倍于Opus 5.5、Samsung AI Recompose改照片角度、42州AG阻Character.AI出售数据、S&P考虑下调NVIDIA评级
